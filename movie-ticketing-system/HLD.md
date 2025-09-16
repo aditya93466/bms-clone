@@ -26,8 +26,10 @@
 - Redis (caching, optional distributed locks / seat cache)
 
 ## Architecture Diagram
-Browsers -> Load Balancer -> Web/App Servers -> (Auth Service, Movie Catalog, Booking Service) -> Database (Postgres)
-Cache (Redis) sits near services for fast reads and locking helpers.
+
+<img width="3840" height="2318" alt="Untitled diagram _ Mermaid Chart-2025-09-16-152349" src="https://github.com/user-attachments/assets/ff1d6eda-d370-4b70-88c3-4d862250f358" />
+<img width="3840" height="2530" alt="Untitled diagram _ Mermaid Chart-2025-09-16-152428" src="https://github.com/user-attachments/assets/227262c3-b1f2-4564-bf42-219b9a8f8819" />
+<img width="3840" height="2080" alt="Untitled diagram _ Mermaid Chart-2025-09-16-152517" src="https://github.com/user-attachments/assets/cf4a81d8-d45a-4297-9e4d-84e56be29c1a" />
 
 ## Data Flow: Search Movies
 1. Client sends GET /movies?city=XYZ
