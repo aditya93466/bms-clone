@@ -49,7 +49,6 @@
 - POST /bookings -> body: { userId, showId, seatIds[] } -> return booking confirmation
 
 ## Sequence Diagram (seat booking)
-User -> App -> BookingService -> Seat availability check (DB lock) -> Update seat status -> Insert Booking -> Commit -> Confirmation to User
 
 ## Concurrency Handling
 Options:
