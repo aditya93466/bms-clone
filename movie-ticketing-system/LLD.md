@@ -43,13 +43,14 @@
 ## APIs
 - POST /users/register  -> register user
 - POST /users/login     -> authenticate (returns a simple token/mock)
+
 - GET /movies?city=xyz  -> list movies in city
 - GET /shows?movieId=123&theaterId=456 -> list showtimes
 - GET /shows/{id}/seats -> list seats with status
 - POST /bookings -> body: { userId, showId, seatIds[] } -> return booking confirmation
 
 ## Sequence Diagram (seat booking)
-
+<img width="3840" height="2309" alt="Untitled diagram _ Mermaid Chart-2025-09-16-152546" src="https://github.com/user-attachments/assets/13442165-278d-4b6e-aff6-ce7022927c25" />
 ## Concurrency Handling
 Options:
 - **Pessimistic Locking (chosen)**: Acquire a DB row-level lock (SELECT ... FOR UPDATE) on the Seat rows being booked. Implemented via JPA `@Lock(LockModeType.PESSIMISTIC_WRITE)` to prevent concurrent updates during the transaction.
